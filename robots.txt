@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://gogo-taxi-shkoder.vercel.app/sitemap.xml
+Sitemap: https://elisabetaguri8-spec.github.io/gogo-taxi-shkoder/sitemap.xml
