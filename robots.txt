@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gogo-taxi-shkoder.vercel.app/sitemap.xml
